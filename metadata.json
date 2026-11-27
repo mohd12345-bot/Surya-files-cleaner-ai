@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Cleaner",
+  "description": "Privacy-first Android storage manager, duplicate & similar photo cleaner, junk cleaner, contact merger, optional Gmail cleaner, and scoped file manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

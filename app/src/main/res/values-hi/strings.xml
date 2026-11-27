@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">स्मार्ट एआई क्लीनर</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_clean">क्लीन</string>
+    <string name="nav_photos">फ़ोटो</string>
+    <string name="nav_files">फ़ाइलें</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_subtitle">डिवाइस स्टोरेज विश्लेषण</string>
+    <string name="storage_used">उपयोग</string>
+    <string name="storage_free">खाली</string>
+    <string name="storage_total">कुल</string>
+    <string name="recoverable_space">बचाया जा सकने वाला स्पेस</string>
+    <string name="btn_scan_phone">फ़ोन स्कैन करें</string>
+    <string name="btn_quick_clean">क्विक क्लीन</string>
+    <string name="btn_cancel_scan">रद्द करें</string>
+    <string name="scanning_progress">डिवाइस फ़ाइलें स्कैन हो रही हैं…</string>
+    <string name="add_folder_access">फ़ोल्डर एक्सेस दें</string>
+    <string name="add_folder_hint">डुप्लीकेट और जंक विश्लेषण के लिए Android SAF द्वारा Downloads, Pictures या DCIM चुनें।</string>
+    <string name="categories_title">क्लीनअप श्रेणियाँ</string>
+
+    <!-- Categories -->
+    <string name="cat_junk">जंक फ़ाइलें</string>
+    <string name="cat_duplicates">डुप्लीकेट फ़ोटो</string>
+    <string name="cat_similar">समान फ़ोटो</string>
+    <string name="cat_large_videos">बड़े वीडियो</string>
+    <string name="cat_screenshots">स्क्रीनशॉट</string>
+    <string name="cat_downloads">डाउनलोड्स</string>
+    <string name="cat_documents">दस्तावेज़</string>
+    <string name="cat_audio">ऑडियो</string>
+    <string name="cat_contacts">संपर्क</string>
+    <string name="cat_email">ईमेल</string>
+    <string name="cat_sms">एसएमएस क्लीनअप</string>
+    <string name="cat_recycle_bin">रीसायकल बिन</string>
+
+    <!-- Smart Duplicate & Similar Photos -->
+    <string name="photos_title">फ़ोटो और मीडिया क्लीनर</string>
+    <string name="tab_exact_duplicates">सटीक डुप्लीकेट</string>
+    <string name="tab_similar_photos">समान फ़ोटो</string>
+    <string name="btn_pick_photos">विश्लेषण के लिए फ़ोटो चुनें</string>
+    <string name="btn_scan_folder">फ़ोल्डर स्कैन करें</string>
+    <string name="btn_select_all">सभी चुनें</string>
+    <string name="btn_deselect_all">चयन हटाएँ</string>
+    <string name="btn_keep_best">सर्वश्रेष्ठ रखें</string>
+    <string name="btn_compare">तुलना करें</string>
+    <string name="btn_move_to_trash">ट्रैश में भेजें</string>
+    <string name="btn_delete_selected">चयनित हटाएँ</string>
+    <string name="badge_best_photo">सर्वश्रेष्ठ फ़ोटो</string>
+    <string name="similar_review_notice">समान फ़ोटो हटाने से पहले आपकी समीक्षा आवश्यक है। कुछ भी स्वतः नहीं हटाया जाता।</string>
+    <string name="exact_dup_notice">फ़ाइल आकार और SHA-256 हैश से मिलान। कम से कम एक मूल फ़ाइल हमेशा सुरक्षित रखी जाती है।</string>
+    <string name="no_photos_scanned">अभी तक कोई डुप्लीकेट नहीं मिला</string>
+    <string name="no_photos_scanned_desc">स्थानीय SHA-256 और समानता विश्लेषण के लिए फ़ोटो चुनें या मीडिया फ़ोल्डर अधिकृत करें।</string>
+
+    <!-- Junk Cleaner -->
+    <string name="junk_title">जंक और ऑप्टिमाइज़ेशन</string>
+    <string name="junk_scope_notice">केवल ऐप का कैश और उपयोगकर्ता द्वारा अधिकृत फ़ाइलें ही स्कैन की जाती हैं। सिस्टम फ़ाइलें और अन्य ऐप्स के निजी डेटा को नहीं छुआ जाता।</string>
+    <string name="btn_review_clean">समीक्षा और क्लीन करें</string>
+    <string name="report_before_after">पहले और बाद की रिपोर्ट</string>
+    <string name="space_freed">खाली किया गया स्पेस</string>
+    <string name="files_cleaned">साफ़ की गई फ़ाइलें</string>
+
+    <!-- Contacts Cleaner -->
+    <string name="contacts_title">संपर्क क्लीनर</string>
+    <string name="contacts_perm_title">संपर्क अनुमति आवश्यक</string>
+    <string name="contacts_perm_desc">संपर्क केवल आपके डिवाइस पर स्थानीय रूप से स्कैन किए जाते हैं और कभी अपलोड नहीं होते।</string>
+    <string name="btn_grant_contacts">संपर्क अनुमति दें</string>
+    <string name="btn_merge_selected">बैकअप और मर्ज करें</string>
+    <string name="contacts_backup_notice">हर मर्ज से पहले स्वतः स्थानीय बैकअप बनाया जाता है।</string>
+    <string name="primary_contact">मुख्य</string>
+
+    <!-- Gmail Cleaner -->
+    <string name="gmail_title">जीमेल क्लीनर</string>
+    <string name="gmail_connect">जीमेल कनेक्ट करें</string>
+    <string name="gmail_disconnect">खाता डिस्कनेक्ट करें</string>
+    <string name="gmail_privacy_note">आधिकारिक Google OAuth 2.0 का उपयोग करता है। हम कभी आपका जीमेल पासवर्ड नहीं पूछते।</string>
+    <string name="btn_archive">आर्काइव</string>
+    <string name="btn_trash">ट्रैश में भेजें</string>
+    <string name="btn_keep">रखें</string>
+    <string name="btn_unsubscribe">अनसब्सक्राइब</string>
+
+    <!-- SMS Cleanup -->
+    <string name="sms_title">एसएमएस क्लीनअप</string>
+    <string name="sms_policy_title">Android और Google Play नीति द्वारा सुरक्षित</string>
+    <string name="sms_policy_desc">आपकी गोपनीयता और OTP/बैंकिंग सुरक्षा के लिए Android केवल डिफ़ॉल्ट मैसेजिंग ऐप को SMS एक्सेस देता है। यह ऐप प्रतिबंधित SMS अनुमति नहीं मांगता।</string>
+    <string name="btn_open_messages">डिफ़ॉल्ट मैसेज ऐप खोलें</string>
+    <string name="btn_import_sms_backup">स्थानीय SMS बैकअप (XML) जांचें</string>
+    <string name="sms_safety_note">OTP, बैंकिंग अलर्ट और व्यक्तिगत संदेश हमेशा सुरक्षित रहते हैं।</string>
+
+    <!-- File Manager -->
+    <string name="files_title">फ़ाइल मैनेजर</string>
+    <string name="search_files_hint">फ़ाइलें और फ़ोल्डर खोजें…</string>
+    <string name="btn_add_storage_folder">फ़ोल्डर जोड़ें (SAF)</string>
+    <string name="action_copy">कॉपी</string>
+    <string name="action_move">मूव</string>
+    <string name="action_rename">नाम बदलें</string>
+    <string name="action_share">शेयर</string>
+    <string name="action_compress">ZIP बनाएँ</string>
+    <string name="action_extract">ZIP निकालें</string>
+    <string name="action_properties">विवरण</string>
+    <string name="action_restore">पुनर्स्थापित करें</string>
+    <string name="action_delete">हटाएँ</string>
+
+    <!-- Settings, Privacy & Premium -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="setting_theme">ऐप थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="setting_language">भाषा</string>
+    <string name="setting_notifications">स्टोरेज रिमाइंडर सूचनाएँ</string>
+    <string name="setting_privacy_dashboard">गोपनीयता और अनुमति डैशबोर्ड</string>
+    <string name="setting_protected_folders">सुरक्षित फ़ोल्डर</string>
+    <string name="setting_premium">स्मार्ट एआई क्लीनर प्रो</string>
+    <string name="privacy_on_device">100% ऑन-डिवाइस विश्लेषण</string>
+    <string name="confirm_deletion_title">क्लीनअप से पहले समीक्षा</string>
+    <string name="confirm_permanent_warning">स्थायी विलोपन पूर्ववत नहीं किया जा सकता। समर्थित फ़ाइलों को रीसायकल बिन में भेजें।</string>
+    <string name="btn_confirm">पुष्टि करें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_close">बंद करें</string>
+
+    <!-- Premium -->
+    <string name="premium_title">प्रो में अपग्रेड करें</string>
+    <string name="premium_restore">खरीदारी पुनर्स्थापित करें</string>
+    <string name="premium_manage">सदस्यता प्रबंधित करें</string>
+    <string name="premium_terms">नए ग्राहकों के लिए 7-दिन का निःशुल्क ट्रायल। अवधि समाप्त होने से 24 घंटे पहले रद्द न करने पर स्वतः नवीनीकरण होगा। कोई छिपा शुल्क नहीं।</string>
+</resources>

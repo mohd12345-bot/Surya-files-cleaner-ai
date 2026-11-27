@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Smart AI Cleaner</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_clean">Clean</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_subtitle">On-Device Storage Analysis</string>
+    <string name="storage_used">Used</string>
+    <string name="storage_free">Free</string>
+    <string name="storage_total">Total</string>
+    <string name="recoverable_space">Recoverable Space</string>
+    <string name="btn_scan_phone">Scan Phone</string>
+    <string name="btn_quick_clean">Quick Clean</string>
+    <string name="btn_cancel_scan">Cancel</string>
+    <string name="scanning_progress">Scanning device files…</string>
+    <string name="add_folder_access">Grant Folder Access</string>
+    <string name="add_folder_hint">Select Downloads, Pictures, or DCIM via Android Storage Access Framework for deep duplicate &amp; junk analysis.</string>
+    <string name="categories_title">Cleanup Categories</string>
+
+    <!-- Categories -->
+    <string name="cat_junk">Junk Files</string>
+    <string name="cat_duplicates">Duplicate Photos</string>
+    <string name="cat_similar">Similar Photos</string>
+    <string name="cat_large_videos">Large Videos</string>
+    <string name="cat_screenshots">Screenshots</string>
+    <string name="cat_downloads">Downloads</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_contacts">Contacts</string>
+    <string name="cat_email">Email</string>
+    <string name="cat_sms">SMS Cleanup</string>
+    <string name="cat_recycle_bin">Recycle Bin</string>
+
+    <!-- Smart Duplicate & Similar Photos -->
+    <string name="photos_title">Photo &amp; Media Cleaner</string>
+    <string name="tab_exact_duplicates">Exact Duplicates</string>
+    <string name="tab_similar_photos">Similar Photos</string>
+    <string name="btn_pick_photos">Pick Photos to Analyze</string>
+    <string name="btn_scan_folder">Scan Folder</string>
+    <string name="btn_select_all">Select All</string>
+    <string name="btn_deselect_all">Deselect All</string>
+    <string name="btn_keep_best">Keep Best</string>
+    <string name="btn_compare">Compare</string>
+    <string name="btn_move_to_trash">Move to Trash</string>
+    <string name="btn_delete_selected">Delete Selected</string>
+    <string name="badge_best_photo">AI Best Pick</string>
+    <string name="similar_review_notice">Visually similar photos require your review before deletion. Nothing is deleted automatically.</string>
+    <string name="exact_dup_notice">Matched by exact file size and SHA-256 hash. At least one original is always kept safe.</string>
+    <string name="no_photos_scanned">No duplicates found yet</string>
+    <string name="no_photos_scanned_desc">Pick photos via Android Photo Picker or authorize a media folder to run local SHA-256 and perceptual similarity analysis.</string>
+
+    <!-- Junk Cleaner -->
+    <string name="junk_title">Junk &amp; Optimization</string>
+    <string name="junk_scope_notice">Only app-owned cache and user-authorized accessible files are analyzed. System files, databases, and private folders of other apps are never touched.</string>
+    <string name="btn_review_clean">Review &amp; Clean</string>
+    <string name="report_before_after">Before &amp; After Report</string>
+    <string name="space_freed">Space Freed</string>
+    <string name="files_cleaned">Files Cleaned</string>
+
+    <!-- Contacts Cleaner -->
+    <string name="contacts_title">Contact Cleaner</string>
+    <string name="contacts_perm_title">Contacts Permission Needed</string>
+    <string name="contacts_perm_desc">Smart AI Cleaner scans contacts locally on your device to group duplicates by normalized phone number, email, or name. Contacts are never uploaded.</string>
+    <string name="btn_grant_contacts">Allow Contacts Access</string>
+    <string name="btn_merge_selected">Backup &amp; Merge</string>
+    <string name="contacts_backup_notice">An automatic local backup is created before every merge.</string>
+    <string name="primary_contact">Primary</string>
+
+    <!-- Gmail Cleaner -->
+    <string name="gmail_title">Gmail Cleaner</string>
+    <string name="gmail_connect">Connect Gmail</string>
+    <string name="gmail_disconnect">Disconnect Account</string>
+    <string name="gmail_privacy_note">Uses official Google OAuth 2.0 with minimum gmail.modify permission. We never ask for your Gmail password and never read emails without authorization.</string>
+    <string name="btn_archive">Archive</string>
+    <string name="btn_trash">Move to Trash</string>
+    <string name="btn_keep">Keep</string>
+    <string name="btn_unsubscribe">Unsubscribe</string>
+
+    <!-- SMS Cleanup -->
+    <string name="sms_title">SMS Cleanup</string>
+    <string name="sms_policy_title">Protected by Android &amp; Google Play Policy</string>
+    <string name="sms_policy_desc">To protect your privacy and OTP/banking security, Android restricts SMS reading and deletion to your default messaging app. Smart AI Cleaner does not request restricted SMS permissions and never pretends to access your inbox.</string>
+    <string name="btn_open_messages">Open Default Messages App</string>
+    <string name="btn_import_sms_backup">Analyze Local SMS Backup (XML)</string>
+    <string name="sms_safety_note">OTPs, banking alerts, and personal threads are always flagged as protected and never auto-selected for removal.</string>
+
+    <!-- File Manager -->
+    <string name="files_title">File Manager</string>
+    <string name="search_files_hint">Search files and folders…</string>
+    <string name="btn_add_storage_folder">Mount Folder (SAF)</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_move">Move</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_compress">Compress (ZIP)</string>
+    <string name="action_extract">Extract ZIP</string>
+    <string name="action_properties">Properties</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Settings, Privacy & Premium -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_theme">App Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_notifications">Storage Reminder Notifications</string>
+    <string name="setting_privacy_dashboard">Privacy &amp; Permissions Dashboard</string>
+    <string name="setting_protected_folders">Protected Folders</string>
+    <string name="setting_premium">Smart AI Cleaner Pro</string>
+    <string name="privacy_on_device">100% On-Device Analysis</string>
+    <string name="confirm_deletion_title">Review Before Cleanup</string>
+    <string name="confirm_permanent_warning">Permanent deletion cannot be undone. Consider moving supported files to Recycle Bin instead.</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Premium -->
+    <string name="premium_title">Upgrade to Pro</string>
+    <string name="premium_restore">Restore Purchases</string>
+    <string name="premium_manage">Manage Subscription</string>
+    <string name="premium_terms">7-day free trial for new subscribers. Automatically renews at selected rate unless canceled at least 24 hours before the end of the current period in Google Play Subscriptions. No hidden charges.</string>
+</resources>
